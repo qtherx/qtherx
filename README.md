@@ -1,28 +1,38 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=qtherx&fontSize=50&fontAlignY=38" alt="qtherx" />
+
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=58A6FF&center=true&vCenter=true&width=460&lines=%24+systems+programmer+%7C+low-level+explorer;Rust+%7C+C+%7C+Go+%7C+Python;Invariants%2C+state+machines+%26+async+runtimes" alt="Typing SVG" />
+  </a>
 </div>
 
-### Tech Stack
+### 🛠️ Tech Stack
 
+**Languages**  
 ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
-### Contributions
+**Frameworks**  
+![Actix](https://img.shields.io/badge/Actix-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Axum](https://img.shields.io/badge/Axum-2B2D42?style=for-the-badge&logo=rust&logoColor=white)
+![Fiber](https://img.shields.io/badge/Fiber-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qtherx/qtherx/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/qtherx/qtherx/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/qtherx/qtherx/output/pacman-contribution-graph.svg">
-</picture>
+---
 
-### Most Used Languages
+### 📊 Stats
 
-![](./profile-summary-card-output/gruvbox/1-repos-per-language.svg)
-![](./profile-summary-card-output/gruvbox/2-most-commit-language.svg)
+<div align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=qtherx&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/wakatime?username=cbf4acb0-5cfa-4e54-9791-5a78a92e1964&layout=compact&theme=tokyonight&hide_border=true" alt="WakaTime Stats" />
+</div>
 
-### Latest Blog Posts
+---
+
+### 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
 - [Process, Thread and Async: what the CPU actually runs?](https://medium.com/@samandar.komilov/process-thread-and-async-what-the-cpu-actually-runs-7ddd0bd33044?source=rss-f359fabb2419------2)
