@@ -1,37 +1,28 @@
-![Header Banner](./img/github-header-banner.png)
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=qtherx&fontSize=50&fontAlignY=38" alt="qtherx" />
+</div>
 
-## About Me
+### Tech Stack
 
-🔭 I enjoy building systems. Perfectionism blocks me sometimes, but I’m not afraid to hit the wall and learn through mistakes.<br>
-❤️ I’m especially drawn to system programming - always asking “why?” and “what’s happening under the hood?”. My first love is C.<br>
-🌱 I’m currently learning invariants, state machines and to build systems following formal RFCs.<br>
-🚀 I want to deepen my DSA and system design skills - consistency is the next challenge.<br>
+![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
-## Socials:
+### Contributions
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/samandar-komilov) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@samandar.komilov) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/14314907) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/SamandarKomil)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qtherx/qtherx/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/qtherx/qtherx/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/qtherx/qtherx/output/pacman-contribution-graph.svg">
+</picture>
 
-## Tech Stack:
+### Most Used Languages
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+![](./profile-summary-card-output/gruvbox/1-repos-per-language.svg)
+![](./profile-summary-card-output/gruvbox/2-most-commit-language.svg)
 
-## Profile Summary Cards
-
-![](https://raw.githubusercontent.com/Samandar-Komilov/Samandar-Komilov/master/profile-summary-card-output/gruvbox/0-profile-details.svg)
-![](https://raw.githubusercontent.com/Samandar-Komilov/Samandar-Komilov/master/profile-summary-card-output/gruvbox/1-repos-per-language.svg)
-![](https://raw.githubusercontent.com/Samandar-Komilov/Samandar-Komilov/master/profile-summary-card-output/gruvbox/2-most-commit-language.svg)
-![](https://raw.githubusercontent.com/Samandar-Komilov/Samandar-Komilov/master/profile-summary-card-output/gruvbox/3-stats.svg)
-![](https://raw.githubusercontent.com/Samandar-Komilov/Samandar-Komilov/master/profile-summary-card-output/gruvbox/4-productive-time.svg)
-
-## Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-## Telegram Channel
-
-<img src="https://telegram-card.vercel.app/?username=voidplog" alt="@voidplog" style="width: 300px; max-width: 100%; height: auto;" />
-
-## Latest Blog Posts
+### Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
 - [Process, Thread and Async: what the CPU actually runs?](https://medium.com/@samandar.komilov/process-thread-and-async-what-the-cpu-actually-runs-7ddd0bd33044?source=rss-f359fabb2419------2)
