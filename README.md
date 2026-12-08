@@ -2,9 +2,11 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=qtherx&fontSize=50&fontAlignY=38" alt="qtherx" />
 
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Curious+about+how+systems+work;Not+a+Pythonista%2C+not+a+Rustacean.+Pragmatic;Once+hated+math+like+hell;Landed+first+job+as+an+Odoo+developer" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Curious+about+how+systems+work;Rustacean.+Into+FP%2C+yet+allergic+to+dogma;First+%22Hello%2C+World%21%22+was+in+C%2B%2B;Landed+first+job+as+an+Odoo+developer;Always+asking+%22what%27s+happening+under+the+hood%3F%22;Still+learning.+Still+breaking+things." alt="Typing SVG" />
   </a>
 </div>
+
+Rustacean.
 
 ### Tech Stack
 
